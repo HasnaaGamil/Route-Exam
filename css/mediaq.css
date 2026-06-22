@@ -1,0 +1,62 @@
+
+.w-65 {
+  width: 65%;
+}
+ .hero h1 {
+        font-size: 60px;
+        font-weight: 700;
+        
+    }
+
+@media (max-width: 1400px) {
+  .w-65 {
+    width: 75%;
+  }
+   .property-types-grid {
+    grid-template-columns: 1fr;
+  }
+ 
+}
+
+@media (max-width: 1024px) {
+  .w-65 {
+    width: 85%;
+  }
+     .hero{
+        padding-top: 150px;
+        
+    }
+    .mega-menu {
+    position: static !important;
+    box-shadow: none;
+    max-height: 75vh;
+    overflow-y: auto;
+  }
+
+}
+
+
+@media (max-width: 768px) {
+  .w-65 {
+    width: 95%;
+  }
+  .hero h1 {
+        font-size: 48px;
+        font-weight: 700;
+        
+    }
+ 
+    .stats-row {
+        gap: 40px;
+    }
+
+    .stat-number {
+        font-size: 28px;
+    }
+}
+
+
+
+
+
+
